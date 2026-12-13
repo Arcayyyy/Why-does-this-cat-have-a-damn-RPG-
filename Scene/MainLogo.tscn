@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://cnrixia6evd0c"]
+
+[ext_resource type="Texture2D" uid="uid://cmgmguxmp58sm" path="res://Import/Art/LogoLightOn.png" id="1_63fcm"]
+[ext_resource type="Texture2D" uid="uid://bdska7y13deka" path="res://Import/Art/LogoNoLight.png" id="2_7ha8w"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_63fcm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_7ha8w")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 1.35
+}]
+
+[node name="MainLogo" type="Control" unique_id=440415544]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=570655682]
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+autoplay = "default"
+frame_progress = 0.06618633

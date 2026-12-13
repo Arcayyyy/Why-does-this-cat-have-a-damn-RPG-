@@ -1,0 +1,8 @@
+[gd_resource type="Theme" format=3 uid="uid://b5ym46idonb5t"]
+
+[ext_resource type="FontFile" uid="uid://i4fjiwsggrw6" path="res://Import/Art/hardtack_12px.ttf" id="1_6tbp3"]
+
+[resource]
+default_font = ExtResource("1_6tbp3")
+RichTextLabel/constants/outline_size = 10
+RichTextLabel/font_sizes/normal_font_size = 20

@@ -1,0 +1,135 @@
+[gd_scene format=3 uid="uid://mum1f4poaxfs"]
+
+[ext_resource type="Texture2D" uid="uid://cwf8rysbq3qvn" path="res://Import/Art/FinalScreen.png" id="1_wur7e"]
+[ext_resource type="FontFile" uid="uid://bl0v3ehuynbw" path="res://Import/Fonts/pirkkala.ttf" id="2_bhvq6"]
+[ext_resource type="Script" uid="uid://cl02t8j67f04x" path="res://Script/FinalScreen.gd" id="2_jh40n"]
+[ext_resource type="FontFile" uid="uid://cjclgbddrubo8" path="res://Import/Fonts/NicoClean-Monospaced.otf" id="3_lj2e3"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_g4v7s"]
+font = ExtResource("2_bhvq6")
+font_size = 69
+
+[sub_resource type="LabelSettings" id="LabelSettings_jh40n"]
+font = ExtResource("3_lj2e3")
+font_size = 21
+
+[sub_resource type="Animation" id="Animation_lj2e3"]
+resource_name = "FadeIn"
+length = 3.0
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2, 3),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_jh40n"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_jh40n"]
+_data = {
+&"FadeIn": SubResource("Animation_lj2e3"),
+&"RESET": SubResource("Animation_jh40n")
+}
+
+[sub_resource type="LabelSettings" id="LabelSettings_yf5fn"]
+font = ExtResource("3_lj2e3")
+font_size = 32
+outline_size = 20
+outline_color = Color(0, 0, 0, 1)
+
+[node name="FinalScreen" type="TextureRect" unique_id=2068498699]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_wur7e")
+script = ExtResource("2_jh40n")
+
+[node name="Thanks" type="Label" parent="." unique_id=1509805313]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 0.24300002
+offset_bottom = 0.039993286
+text = "Thanks for playing !"
+label_settings = SubResource("LabelSettings_g4v7s")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Message" type="Label" parent="." unique_id=61447096]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 0.24300002
+offset_left = 89.0
+offset_top = 175.0
+offset_right = -670.0
+offset_bottom = 140.04
+text = "Now he will probably annihilate
+ the world or something like that"
+label_settings = SubResource("LabelSettings_jh40n")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AnimPl" type="AnimationPlayer" parent="." unique_id=1168612409]
+libraries/ = SubResource("AnimationLibrary_jh40n")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=613494590]
+z_index = 10
+layout_mode = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(0, 0, 0, 1)
+
+[node name="SpeedrunStuff" type="Control" parent="." unique_id=114399209]
+z_index = 1
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="SpeedrunStuff" unique_id=1638200160]
+z_index = -1
+layout_mode = 0
+offset_left = -23.0
+offset_top = 452.0
+offset_right = 629.0
+offset_bottom = 545.0
+text = "You final time is
+"
+label_settings = SubResource("LabelSettings_yf5fn")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Time" type="Label" parent="SpeedrunStuff" unique_id=1361809843]
+z_index = -1
+layout_mode = 0
+offset_left = -23.0
+offset_top = 505.0
+offset_right = 629.0
+offset_bottom = 572.0
+text = "00 min, 00 sec
+"
+label_settings = SubResource("LabelSettings_yf5fn")
+horizontal_alignment = 1
+vertical_alignment = 1

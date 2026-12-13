@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://dbyk7jk27aqbl"]
+
+[ext_resource type="Script" uid="uid://bhyij0yt2oamg" path="res://Script/RPGBullet.gd" id="1_hcv67"]
+[ext_resource type="Texture2D" uid="uid://0ixpa6o1gpm3" path="res://Import/Art/RPGBullet.png" id="2_cmkq4"]
+
+[sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_g4v7s"]
+points = PackedVector2Array(-4, -4, 2, 0, -4, 4)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g4v7s"]
+radius = 12.0
+height = 80.0
+
+[node name="RPGBullet" type="CharacterBody2D" unique_id=479183899]
+position = Vector2(-80, 0)
+collision_layer = 8
+collision_mask = 2
+script = ExtResource("1_hcv67")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1878228282]
+position = Vector2(40, 0)
+shape = SubResource("ConvexPolygonShape2D_g4v7s")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2081811974]
+position = Vector2(38, 2)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("2_cmkq4")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1684919010]
+collision_layer = 8
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1084628647]
+position = Vector2(40, 0)
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_g4v7s")

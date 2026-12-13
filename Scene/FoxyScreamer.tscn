@@ -1,0 +1,128 @@
+[gd_scene format=3 uid="uid://cnb7k7u7gx7qa"]
+
+[ext_resource type="Texture2D" uid="uid://cuog8ieg7jb2i" path="res://Import/Art/Frames foxy/1.png" id="1_5d3dl"]
+[ext_resource type="Script" uid="uid://d4imhc7bv60b2" path="res://Script/FoxyScreamer.gd" id="1_db6vs"]
+[ext_resource type="Texture2D" uid="uid://b1v6os1rjw086" path="res://Import/Art/Frames foxy/2.png" id="2_db6vs"]
+[ext_resource type="Texture2D" uid="uid://ckm7nncj8oh54" path="res://Import/Art/Frames foxy/3.png" id="3_qs7p4"]
+[ext_resource type="Texture2D" uid="uid://bj6eggme38b3b" path="res://Import/Art/Frames foxy/4.png" id="4_6if1x"]
+[ext_resource type="Texture2D" uid="uid://ca11y5hr4ngy2" path="res://Import/Art/Frames foxy/5.png" id="5_a4ubu"]
+[ext_resource type="Texture2D" uid="uid://dqt3wegv1sdgl" path="res://Import/Art/Frames foxy/6.png" id="6_ioq00"]
+[ext_resource type="Texture2D" uid="uid://dhc5lowja4i45" path="res://Import/Art/Frames foxy/7.png" id="7_cuicq"]
+[ext_resource type="Texture2D" uid="uid://c1ogq5vdc0m5q" path="res://Import/Art/Frames foxy/8.png" id="8_4a4ll"]
+[ext_resource type="Texture2D" uid="uid://qgrxwv312j61" path="res://Import/Art/Frames foxy/9.png" id="9_6gq8n"]
+[ext_resource type="Texture2D" uid="uid://dtfk01o7rv1u8" path="res://Import/Art/Frames foxy/10.png" id="10_fvvjk"]
+[ext_resource type="Texture2D" uid="uid://c32h43q6opi3x" path="res://Import/Art/Frames foxy/11.png" id="11_7dj0g"]
+[ext_resource type="Texture2D" uid="uid://b00q5yjjvxpla" path="res://Import/Art/Frames foxy/12.png" id="12_ndgmw"]
+[ext_resource type="Texture2D" uid="uid://bx8620p4gquhp" path="res://Import/Art/Frames foxy/13.png" id="13_4nm53"]
+[ext_resource type="Texture2D" uid="uid://bjoe0y7erxg3p" path="res://Import/Art/Frames foxy/14.png" id="14_kvxdp"]
+[ext_resource type="Texture2D" uid="uid://b2jy3n2242q5m" path="res://Import/Art/Frames foxy/15.png" id="15_e3hdk"]
+[ext_resource type="Texture2D" uid="uid://bjbwcf34ehnh" path="res://Import/Art/Frames foxy/16.png" id="16_vxbdm"]
+[ext_resource type="Texture2D" uid="uid://b8g6asvqajhhm" path="res://Import/Art/Frames foxy/17.png" id="17_pjxxn"]
+[ext_resource type="Texture2D" uid="uid://dhxtcqkbnrl84" path="res://Import/Art/Frames foxy/18.png" id="18_1lmey"]
+[ext_resource type="Texture2D" uid="uid://m2cmkajtbvuf" path="res://Import/Art/Frames foxy/19.png" id="19_1hch2"]
+[ext_resource type="Texture2D" uid="uid://o2vllbqcmyj0" path="res://Import/Art/Frames foxy/20.png" id="20_e03kg"]
+[ext_resource type="Texture2D" uid="uid://ocd0mslh2c2j" path="res://Import/Art/Frames foxy/21.png" id="21_hfrgh"]
+[ext_resource type="Texture2D" uid="uid://bky78o2nwsjo6" path="res://Import/Art/Frames foxy/22.png" id="22_qxiyq"]
+[ext_resource type="Texture2D" uid="uid://c5pl7uvnuhce4" path="res://Import/Art/Frames foxy/23.png" id="23_3tu76"]
+[ext_resource type="Texture2D" uid="uid://5wup61xdtpod" path="res://Import/Art/Frames foxy/24.png" id="24_7cok4"]
+[ext_resource type="Texture2D" uid="uid://d067obmbdaekb" path="res://Import/Art/Frames foxy/25.png" id="25_pjcm7"]
+[ext_resource type="Texture2D" uid="uid://bpt7pnmx7xccm" path="res://Import/Art/Frames foxy/26.png" id="26_q5wsf"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_5d3dl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_db6vs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_qs7p4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_6if1x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_a4ubu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_ioq00")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_cuicq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_4a4ll")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_6gq8n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_fvvjk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_7dj0g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_ndgmw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_4nm53")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_kvxdp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_e3hdk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_vxbdm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_pjxxn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_1lmey")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_1hch2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_e03kg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_hfrgh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_qxiyq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_3tu76")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_7cok4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_pjcm7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_q5wsf")
+}],
+"loop": 0,
+"name": &"boo",
+"speed": 25.0
+}]
+
+[node name="FoxyScreamer" type="CanvasLayer" unique_id=951250035]
+script = ExtResource("1_db6vs")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1613849851]
+z_index = 21
+position = Vector2(637.44446, 358)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+animation = &"boo"
+autoplay = "boo"
+frame = 25
+frame_progress = 1.0
